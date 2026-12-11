@@ -1,0 +1,14 @@
+{
+    "4840D6": {
+        "Last Type Code": 4,
+        "Last Category": "Aircraft Identification",
+        "Callsign": "KLM1023"
+    },
+    "40621D": {
+        "Last Type Code": 11,
+        "Last Category": "Airborne Position (barometric altitude)",
+        "Altitude (feet)": 38000,
+        "Latitude": 52.26578,
+        "Longitude": 3.938913
+    }
+}
