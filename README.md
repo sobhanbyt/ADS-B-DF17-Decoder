@@ -63,7 +63,7 @@ ADS_B_PROJECT/
 Clone the repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/sobhanbyt/ADS-B-DF17-Decoder.git
 ```
 
 Enter the project directory:
