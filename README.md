@@ -50,7 +50,7 @@ ADS_B_PROJECT/
 │   └── test_decoder.py
 └── data/
     ├── messages.txt
-    └── aircraft_database.json
+    
 ```
 
 ## Requirements
@@ -69,7 +69,7 @@ git clone https://github.com/sobhanbyt/ADS-B-DF17-Decoder.git
 Enter the project directory:
 
 ```bash
-cd ADS_B_PROJECT
+cd ADS-B-DF17-Decoder
 ```
 
 ## Usage
