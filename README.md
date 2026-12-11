@@ -146,5 +146,4 @@ The database uses ICAO addresses as aircraft identifiers.
 Choose a license before public distribution. No license is implied by this repository unless one is added.
 
 ## Author
-
-Developed as a Python and aviation technology learning project.
+sobhan bayat
